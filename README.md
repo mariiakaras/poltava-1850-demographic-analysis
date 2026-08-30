@@ -22,7 +22,7 @@ In the mid-19th century, the Poltava Governorate presented a stark divide betwee
 ## Core Analytical Findings
 
 * **The Geography of Freedom:** Free Cossacks were heavily concentrated in central and northern districts (peaking in Zinkivskyi poviat at ~66%), whereas southern and eastern districts were predominantly dominated by serf estates.
-* **The Wealth Paradox (OLS Regression):** Statistical evaluation of land-per-capita metrics revealed that legal freedom did not guarantee wealth—Cossack-dense districts possessed slightly less land per person than areas dominated by noble estates.
+* **The Wealth Paradox (OLS Regression):** Statistical evaluation of land-per-capita metrics revealed that legal freedom did not guarantee wealth - Cossack-dense districts possessed slightly less land per person than areas dominated by noble estates.
 * **The 1848 Mortality Crisis:** Time-series analysis of vital statistics ("Demographic Scissors") exposed a catastrophic mortality spike in 1848 where total deaths drastically outpaced births, identifying an unrecorded epidemic/famine wave across the governorate.
 
 ---
