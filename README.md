@@ -1,7 +1,8 @@
 # Historical Demographic Analysis: Poltava Governorate (1835–1850)
 ### Free People vs. Serfs: Social Hierarchy, Land Distribution, and Demographic Resilience
 
-[![Open in Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/mariiakaras/poltava-1850-demographic-analysis/blob/main/final_project.ipynb)
+> **Live Interactive Report:** [View Full Web Analysis](https://colab.research.google.com/github/mariiakaras/poltava-1850-demographic-analysis/blob/main/final_project.ipynb)
+
 ---
 
 ## Project Overview
